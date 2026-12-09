@@ -32,4 +32,11 @@
 <img width="692" alt="image" src="https://github.com/user-attachments/assets/d14ee84f-5257-41cd-9027-4b8986cbc54e" />
 
 17. Добавляю в sort.c в main() printf("hello git\n");
-18. 
+18. Содержимое в файле sort.c изменилось, новая строчка
+19. git status указывает на up date в ветке main
+20. запускаю git restore sort.c
+21. строчка в файле исчезла
+22. git status показывает что изменений нет
+<img width="702" height="298" alt="image" src="https://github.com/user-attachments/assets/342bc1f5-debf-4f9a-9c4d-881ef0b8b1ad" />
+
+23. Пушу на удаленный репозиторий ветку
