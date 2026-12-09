@@ -26,4 +26,10 @@
 <img width="717" alt="image" src="https://github.com/user-attachments/assets/ac471d8b-71e0-4c75-a40e-102180cf1611" />
 
 15. индексирую изменения и делаю коммит
-16. смотрю в журнал 
+<img width="716" height="89" alt="image" src="https://github.com/user-attachments/assets/78de9098-4634-4018-bd25-04676dacbee1" />
+
+16. смотрю в журнал
+<img width="692" alt="image" src="https://github.com/user-attachments/assets/d14ee84f-5257-41cd-9027-4b8986cbc54e" />
+
+17. Добавляю в sort.c в main() printf("hello git\n");
+18. 
