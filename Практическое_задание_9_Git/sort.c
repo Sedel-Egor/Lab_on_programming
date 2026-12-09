@@ -16,3 +16,7 @@ void bubbleSort(int arr[], int n) {
         }
     }
 }
+int main(){
+    int a[6] = {4, 6, 2, 16, 64};
+    bubbleSort(a, 6);
+}
