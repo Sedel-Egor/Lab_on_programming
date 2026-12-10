@@ -25,3 +25,31 @@ echo "This is an indispensable truth!" > file.txt
 <img width="777" alt="image" src="https://github.com/user-attachments/assets/6a9859e3-20a4-470a-bea3-8a4bf8ac3829" />
 
 11) Пушу изменения
+
+## Merge конфликты для сортировки MergeSort на python.
+
+1) Находясь в ветке master создадим файл mergesort.py с содержимым из
+base.py (см. приложение)
+2) Проиндексируем файл и закоммитим
+3) Создадим новую ветку Mergesort-Impl и переключимся на нее.
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/1dd64982-a17f-45ad-953a-73c31dbce160" />
+
+4) Содержимое файла mergesort.py заменим на код из righty.py
+5) Коммитим изменения.
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/9d2976b9-8cb3-4ab3-a69b-05d07ad6893a" />
+
+6) Переключаемся на master и меняем все содержимое mergesort.py на
+lefty.py
+7) Коммитим изменения.
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/2c331c48-6306-4373-bd2e-40f8497ea7c4" />
+
+8) Что показывает git log --oneline –graph?
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/198429dc-7cd7-4539-9ed0-6f43487e8e98" />
+
+9) Что показывает git branch?
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/a024f285-20ab-4421-bb33-0e25ff1e1362" />
+
+10) Необходимо смержить Mergesort-Impl в master.
+11) После исправления всех merge конфликтов запушить в master
+изменения.
+12) Запушить документ с результатами вашей работы
