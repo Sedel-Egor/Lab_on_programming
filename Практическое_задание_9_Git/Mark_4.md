@@ -40,3 +40,50 @@
 <img width="702" height="298" alt="image" src="https://github.com/user-attachments/assets/342bc1f5-debf-4f9a-9c4d-881ef0b8b1ad" />
 
 23. Пушу на удаленный репозиторий ветку
+
+## Ветки и ff-merge
+
+1. Создал файл greeting.txt, проиндексировал его и закоммитил с
+сообщением “Add file greeting.txt”.
+2. Добавил в этот файл слово hello, индексировал и закоммитил с текстом
+"Add content to greeting.txt"
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/28436637-d07b-429b-9f33-87a39f6bffc9" />
+
+3. Создал ветку с именем feature/uppercase
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/669a9193-ff90-4014-8820-a0281c70c49a" />
+
+4. Переключаюсь на эту ветку
+5. git status показывает что непроиндексированных изменений нет
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/eced934a-255f-4fa6-83e1-c9acaecad82c" />
+
+6. Отредактировал greeting.txt, чтобы он содержал приветствие в верхнем
+регистре
+7. Добавил файл greeting.txt и закоммитил его
+8. Каков вывод git branch?
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/58b22693-a4c5-40c0-a963-c6d1b8cd6c25" />
+
+9. Сделал вывод git log --oneline --graph --all
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/191cc6c8-e320-44a7-97b2-b30c2d240777" />
+
+10. Переключаюсь на главную ветку
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/8ba976c4-21ac-4db4-ae7e-e086ad964a3c" />
+
+11. Использую cat, чтобы увидеть содержимое файла greetings.txt
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/7707da11-5d83-4897-85f5-ba80a4a3c750" />
+
+12.Сравниваю ветки
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/779d540a-f52d-46d2-9e71-15fc0ab6a69c" />
+
+13. Объединяю ветки
+14.Использую cat, чтобы увидеть содержимое файла greetings.txt
+15.Удаляю ветку с заглавными буквами (feature/uppercase)
+16.Смержить ветку mybranch в master (git merge)
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/bf016b39-0594-4c2c-ad18-9d3763937efd" />
+
+17. Смотрю что выводит git log --oneline --graph –all
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/deca65de-d731-4b3e-9db7-bdebdfca17f5" />
+
+18. Пушу изменения ветки main на удаленный репо.
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/3b6a6064-73fd-43d7-88f3-83060a1e29cf" />
+
+19. Пушу документ с результатами работы
