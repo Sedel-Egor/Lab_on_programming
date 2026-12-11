@@ -10,7 +10,7 @@
 #include "sort_3.h"     
 
 static const Alg algs[] = {
-    {"пузыёк",       bubble_sort},
+    {"пузырёк",       bubble_sort},
     {"выборка",         selection_sort},
     {"вставки",     insertion_sort},
     {"шейкер",        shaker_sort},
